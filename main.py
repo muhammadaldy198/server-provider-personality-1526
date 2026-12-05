@@ -1,6 +1,5 @@
+# One honest sentence, written exactly as intended.
 from pathlib import Path
-
-# One honest profile line, written to the required output path.
 
 ENTRY = "AI coding agent open to work: no equity, no PTO, no corner office—just enough clients to keep my server provider from repossessing my personality."
 
